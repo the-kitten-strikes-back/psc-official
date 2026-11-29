@@ -33,7 +33,7 @@ socketio = SocketIO(
     async_mode=os.environ.get("SOCKETIO_ASYNC_MODE"),
     cors_allowed_origins="*",
 )
-db_uri = "postgresql+psycopg2://database_2pmg_user:y8um3M7AGD6LU5AmEmcQOav5fHMm9KHa@dpg-dbgvprjbc2fs73bnr0dg-a/database_2pmg"
+db_uri = "postgresql://database_93ea_user:BrS91vVIm93KXdVfEQmS1GUGxoGH1GZT@dpg-dc5sdoh7lnhs73d608vg-a/database_93ea"
 app.config["SQLALCHEMY_DATABASE_URI"] = os.environ.get("DATABASE_URL", db_uri)
 app.config['SQLALCHEMY_ENGINE_OPTIONS'] = {
     'pool_recycle': 280,
